@@ -11,14 +11,14 @@
 <meta property="og:title" content="0u0 ｜ 作品一覧">
 <meta property="og:description" content="0u0の作品が読める場所の一覧。小説家になろう・カクヨム・エブリスタ。">
 <meta property="og:url" content="https://0u0v.github.io/bokunosekai/works/">
-<meta property="og:image" content="https://0u0v.github.io/bokunosekai/card.png">
+<meta property="og:image" content="https://0u0v.github.io/bokunosekai/card_takinomon_1.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="夜の森で焚き火のそばに座る旅人">
+<meta property="og:image:alt" content="蔦をよけて、滝のそばの石の門を見る旅人">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="0u0 ｜ 作品一覧">
 <meta name="twitter:description" content="0u0の作品が読める場所の一覧。小説家になろう・カクヨム・エブリスタ。">
-<meta name="twitter:image" content="https://0u0v.github.io/bokunosekai/card.png">
+<meta name="twitter:image" content="https://0u0v.github.io/bokunosekai/card_takinomon_1.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E">
 
@@ -143,18 +143,10 @@
      　「完結」の1行だけで話数も無く、**話数の有無も「完結／完結済み」の言い方も作品ごとに揺れていた**）＝
      　◆**上の行（`.wnote`）＝話数と状態。**完結した作品は「全◯話・完結」、連載中は「連載中」、
      　　章で区切って出している作品は「第2章 連載中」。★**「完結済み」とは言わない。**
-     　◆**下の行（`.wdate`）＝更新の形。**「<b>月・水・金</b>の21時更新」。
-     ★★**更新日は作品ごとに、その作品の枠の中へ**（0u0さん 2026-09-01）＝頻度が作品ごとに違うので、
-     　**全体に1行だけ置く形では、どの作品の話か分からない。**
-     ★★**2行に分ける理由**＝1行に繋ぐと、狭い画面で語の途中から折り返して二行になる。
-     　**どうせ二行になるなら、切れ目をこちらで決める。**
-     ★★**曜日だけ地の色（--paper）で立てる**＝ここが「いつ来ればいいか」の答え。
-     　◆★**色では分けない**（このページの決まり）。**明るさの差だけ**で立てている。
+     　◆**更新の曜日と時刻は出さない**＝外へ出る字に更新の曜日・時刻を書かない（正＝`4投稿\100ルール\宣伝戦略.txt`【5】）。作品の枠に `.wdate` の行を置かない。
      ★★★**どちらの中身も台帳から差し込む**＝印を置いておけば、`ageru.py` が上げる直前に入れ替える。
      　◆`data-姿="<作品名>"` … 正は `patrol.py` の `巡回["作品"]` の `札`（作るのは `patrol.一覧の札`）。
-     　◆`data-更新日="<作品名>"` … 正は `巡回["更新日"]`（作るのは `daichoio.器の言い方`）。
-     　◆★★★**更新の無い作品（完結した・更新期間の外）は、更新の札が `<p>` ごと落ちる**＝
-     　　**完結の日に人が印を外す手は要らない。**空の `.wdate` は `:empty` で席も取らない。
+     　◆`data-更新日` の印は置かない（置くと台帳の `巡回["更新日"]` から曜日と時刻が差し込まれる）。
      　◆★**HTMLに書いてある字は見本**（`file:///` で開いたときに正しく見えるため）。**手で直さない。**
      　◆★**作品を1つ増やすのは姿の表（`patrol.別の作品`）の1件**＝器は印を置くだけ。 */
   .wdate {
@@ -318,7 +310,6 @@
     <section class="work">
       <h2 class="wname">僕の世界</h2>
       <p class="wnote" data-姿="僕の世界">連載中</p>
-      
       <nav class="doors">
         <a class="door" href="go/sekai-narou.html">なろう</a>
         <a class="door" href="go/sekai-kakuyomu.html">カクヨム</a>
@@ -329,7 +320,6 @@
     <section class="work">
       <h2 class="wname"><span>五年で三十二回毒を呑まされた</span><span>婚約者ですが、</span><span>婚約破棄されたので</span><span>今後の毒見はご自分でどうぞ</span></h2>
       <p class="wnote" data-姿="毒見役令嬢">前章 全4話・完結</p>
-      
       <nav class="doors">
         <a class="door" href="go/n1-narou.html">なろう</a>
         <a class="door" href="go/n1-kakuyomu.html">カクヨム</a>
@@ -346,7 +336,6 @@
     <section class="work">
       <h2 class="wname"><span>毒と美食の</span><span>大公家事件簿</span></h2>
       <p class="wnote" data-姿="毒と美食の大公家事件簿">第二章 連載中</p>
-      
       <nav class="doors">
         <a class="door" href="go/n2-narou.html">なろう</a>
         <a class="door" href="go/n2-kakuyomu.html">カクヨム</a>
@@ -363,7 +352,6 @@
     <section class="work">
       <h2 class="wname"><span>追放された荷物持ちですが、</span><span>「何かあったら実家を頼れ」と</span><span>言って死んだ男の家で、</span><span>塩を撒かれました</span></h2>
       <p class="wnote" data-姿="追放された荷物持ち">全5話・完結</p>
-      
       <nav class="doors">
         <a class="door" href="go/n3-narou.html">なろう</a>
         <a class="door" href="go/n3-kakuyomu.html">カクヨム</a>
@@ -380,7 +368,6 @@
     <section class="work">
       <h2 class="wname"><span>うろ覚えの現代知識で</span><span>戦争を終わらせた英雄ですが、</span><span>国を追放されました</span></h2>
       <p class="wnote" data-姿="うろ覚えの英雄">全10話・完結</p>
-      
       <nav class="doors">
         <a class="door" href="go/n4-narou.html">なろう</a>
         <a class="door" href="go/n4-kakuyomu.html">カクヨム</a>
